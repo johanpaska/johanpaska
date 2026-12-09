@@ -44,16 +44,10 @@ Software engineer based in Bandung, Indonesia. I build production web applicatio
 
 ### Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,astro,tailwind,cloudflare,supabase,nodejs&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,astro,tailwind,cloudflare,supabase,nodejs&theme=light" />
-  <img alt="Web and Cloud Stack" src="https://skillicons.dev/icons?i=ts,nextjs,react,astro,tailwind,cloudflare,supabase,nodejs&theme=light" height="36" />
-</picture>
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend & UI** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Castro%2Ctailwind%2Chtml%2Ccss%2Cfigma&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Castro%2Ctailwind%2Chtml%2Ccss%2Cfigma&theme=light" /><img alt="TypeScript, JavaScript, Next.js, React, Astro, Tailwind CSS, HTML, CSS, Figma" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Castro%2Ctailwind%2Chtml%2Ccss%2Cfigma&theme=light" height="36" /></picture> |
+| **Edge & Backend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Csupabase%2Cnodejs%2Ckotlin%2Cktor%2Cpython%2Csqlite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Csupabase%2Cnodejs%2Ckotlin%2Cktor%2Cpython%2Csqlite&theme=light" /><img alt="Cloudflare, Workers, Supabase, Node.js, Kotlin, Ktor, Python, SQLite" src="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Csupabase%2Cnodejs%2Ckotlin%2Cktor%2Cpython%2Csqlite&theme=light" height="36" /></picture> |
+| **Desktop, AI & Tools** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ctauri%2Cpytorch%2Cgit%2Cgithubactions%2Clinux%2Cpostman&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Ctauri%2Cpytorch%2Cgit%2Cgithubactions%2Clinux%2Cpostman&theme=light" /><img alt="Rust, Tauri, PyTorch, Git, GitHub Actions, Linux, Postman" src="https://skillicons.dev/icons?i=rust%2Ctauri%2Cpytorch%2Cgit%2Cgithubactions%2Clinux%2Cpostman&theme=light" height="36" /></picture> |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,tauri,kotlin,python,sqlite,figma,git,linux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,tauri,kotlin,python,sqlite,figma,git,linux&theme=light" />
-  <img alt="Systems and Backend Stack" src="https://skillicons.dev/icons?i=rust,tauri,kotlin,python,sqlite,figma,git,linux&theme=light" height="36" />
-</picture>
-
-<sub>Also working with: Cloudflare D1 / KV / R2 · OpenNext · GSAP · Framer Motion · Theatre.js · Ktor · Gemini API · Web Push VAPID · FFmpeg · Chrome Extensions</sub>
+<sub>Also working with: Cloudflare D1 / KV / R2 · OpenNext · GSAP · Framer Motion · Theatre.js · Gemini API · Web Push VAPID · FFmpeg · Chrome Extensions</sub>
