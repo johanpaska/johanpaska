@@ -9,7 +9,7 @@ Software engineer based in Bandung, Indonesia. I build production web applicatio
 ### Flagship Products
 
 **[Hadirly](https://hadirly.id)** — B2B white-label digital invitation & QR guestbook platform for wedding organizers, event organizers, and venues. Built on Next.js 15 Edge and Cloudflare (Pages, Workers, D1, KV, R2) with multi-tenant subdomain routing, <3s offline-capable QR check-in, VIP arrival push alerts, and scroll-driven 3D cultural heritage templates.  
-<sub><code>Private · Production</code> · Also powers <a href="https://gividigital.com">GIVI Digital</a> · <a href="https://github.com/johanpaska/hadirly-showcase">Architecture & Case Study →</a></sub>
+<sub><code>Private · Production</code> · <a href="https://github.com/johanpaska/hadirly-showcase">Architecture & Case Study →</a></sub>
 
 **[Creatorku](https://creatorku.web.id)** — Two-sided creator-brand marketplace and campaign workspace for Indonesia. Unifies creator discovery with verified analytics, AI Match, AI brief generation, automated contracts, payment holding, 9:16 video draft review, payout tracking, and free creator storefronts on Next.js + OpenNext Cloudflare Workers.  
 <sub><code>Private · Production</code> · <a href="https://creatorku.web.id/brand">Interactive Demo (Brand & Creator) →</a> · <a href="https://github.com/johanpaska/creatorku-showcase">Features & Architecture →</a></sub>
@@ -22,7 +22,6 @@ Software engineer based in Bandung, Indonesia. I build production web applicatio
 | :--- | :--- | :--- | :--- |
 | **[Hadirly](https://hadirly.id)** | White-label digital invitation & QR guestbook SaaS | Next.js 15, Cloudflare Edge, D1/KV/R2, GSAP, Theatre.js | `Live` · [Case Study](https://github.com/johanpaska/hadirly-showcase) |
 | **[Creatorku](https://creatorku.web.id)** | Creator-brand marketplace, AI Match & payment holding workspace | Next.js, OpenNext, Cloudflare Workers, AI Match | `Live` · [Case Study](https://github.com/johanpaska/creatorku-showcase) |
-| **[GIVI Digital](https://gividigital.com)** | Multi-brand white-label event deployment (120+ themes, 5 languages, thermal printer) | Next.js 15, Cloudflare D1/R2, Web Push, Gemini AI | `Live` · Private |
 | **[Garis Wedding Planner](https://garisweddingplanner.web.id)** | Commercial wedding planning platform with SEO-first App Router & PWA | Next.js, TypeScript, Tailwind CSS | `Live` · Private |
 | **[INLUX Photobooth](https://inlux.hadirly.id)** | Interactive photobooth showcase, template gallery & booking site | Astro 5, React 19, Tailwind v4, GSAP | `Live` · Private |
 | **Outfitly Studio** | Local-first Windows desktop app (`.exe`/`.msi`) with Chrome Extension bridge for AI content workflows | Tauri 2, Rust, SQLite, Next.js | `Desktop` · Private |
