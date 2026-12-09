@@ -1,62 +1,125 @@
+<div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Johan Paska — Product Engineer" src="./assets/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Johan Paska — Product Engineer" src="./assets/hero-light.svg" width="100%" />
 </picture>
 
-[hadirly.id](https://hadirly.id) · [Architecture Case Study](https://github.com/johanpaska/hadirly-showcase) · [Email](mailto:johanpaska@gmail.com)
+<br/>
+
+<a href="https://hadirly.id"><img src="https://img.shields.io/badge/Hadirly-hadirly.id-10B981?style=flat-square&logo=cloudflare&logoColor=white" alt="Hadirly" /></a>
+<a href="https://github.com/johanpaska/hadirly-showcase"><img src="https://img.shields.io/badge/Case_Study-Architecture-161B22?style=flat-square&logo=github&logoColor=white" alt="Architecture Case Study" /></a>
+<a href="https://garisweddingplanner.web.id"><img src="https://img.shields.io/badge/Client-Garis_Wedding_Planner-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Garis Wedding Planner" /></a>
+<a href="https://inlux.hadirly.id"><img src="https://img.shields.io/badge/Client-INLUX_Photobooth-161B22?style=flat-square&logo=astro&logoColor=white" alt="INLUX Photobooth" /></a>
+<a href="mailto:johanpaska@gmail.com"><img src="https://img.shields.io/badge/Contact-johanpaska@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
 
 ---
 
-### Live Production & Flagship Products
+### Selected Production & Engineering Work
 
-Commercial platforms, client websites, and native desktop software running in production. Proprietary source code remains private.
+<sub>Commercial SaaS, live client websites, desktop systems, and open-source software. Proprietary codebases remain private.</sub>
 
-| Project | Overview | Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **[Hadirly](https://hadirly.id)**<br/><sub>[Architecture Case Study](https://github.com/johanpaska/hadirly-showcase)</sub> | White-label B2B digital invitation & QR guestbook platform for WO, EO, and event venues. Multi-tenant subdomain routing, <3s offline-capable check-in, live greeting display, Web Push VIP alerts, and scroll-driven 3D heritage templates. | Next.js 15 Edge, TypeScript, Cloudflare Pages/D1/KV/R2, GSAP, Theatre.js, Gemini AI | Private · Production |
-| **[GIVI Digital](https://gividigital.com)** | Multi-brand white-label deployment built on the event platform engine — 120+ themes, 5-language support, AI guest concierge, seating plan, private PIN lock, and Bluetooth mini thermal printer support. | Next.js 15, Cloudflare D1/KV/R2, Web Push VAPID, Resend | Private · Production |
-| **[Garis Wedding Planner](https://garisweddingplanner.web.id)** | Commercial web platform for full planning, partial planning, and wedding day coordination with SEO-first rendering, PWA manifest, and structured public/internal routing. | Next.js App Router, TypeScript, Tailwind CSS | Private · Production |
-| **[INLUX Photobooth](https://inlux.hadirly.id)** | Interactive showcase, package catalog, template gallery, and booking flow built for a commercial photobooth studio. | Astro 5, React 19, Tailwind CSS v4, GSAP, Framer Motion | Private · Production |
-| **Outfitly Studio** | Local-first Windows desktop studio (`.exe`/`.msi`) for fashion affiliate curation and AI-assisted OOTD content generation, paired with a Chrome Extension over a local HTTP bridge. | Tauri 2, Rust, SQLite (`rusqlite`), Next.js, Chrome Extension | Private · Desktop |
+<p align="center">
+  <a href="https://hadirly.id">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hadirly-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hadirly-light.svg" />
+      <img alt="Hadirly — White-Label Event SaaS" src="./assets/card-hadirly-light.svg" width="48%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://gividigital.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-givi-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-givi-light.svg" />
+      <img alt="GIVI Digital — Multi-Brand Event Platform" src="./assets/card-givi-light.svg" width="48%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://garisweddingplanner.web.id">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-garis-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-garis-light.svg" />
+      <img alt="Garis Wedding Planner" src="./assets/card-garis-light.svg" width="48%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://inlux.hadirly.id">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-inlux-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-inlux-light.svg" />
+      <img alt="INLUX Photobooth" src="./assets/card-inlux-light.svg" width="48%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-outfitly-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-outfitly-light.svg" />
+    <img alt="Outfitly Studio — Tauri 2 and Rust Desktop App" src="./assets/card-outfitly-light.svg" width="48%" />
+  </picture>
+  &nbsp;
+  <a href="https://github.com/johanpaska/yunamu-coffee">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-yunamu-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-yunamu-light.svg" />
+      <img alt="Yunamu Coffee — QR Ordering and KDS" src="./assets/card-yunamu-light.svg" width="48%" />
+    </picture>
+  </a>
+</p>
 
 ---
 
-### Open Source & Engineering Repositories
+### Tech Stack
 
-Public codebases covering edge full-stack applications, IoT telemetry UI, backend architecture, and system design documentation.
+<div align="center">
 
-| Repository | Summary | Primary Stack |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,astro,tailwind,cloudflare,supabase,nodejs,rust,tauri,kotlin,python,sqlite,figma,git,linux&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nextjs,react,astro,tailwind,cloudflare,supabase,nodejs,rust,tauri,kotlin,python,sqlite,figma,git,linux&perline=8&theme=light" />
+  <img alt="Tech Stack — TypeScript, Next.js, React, Astro, Tailwind, Cloudflare, Supabase, Node.js, Rust, Tauri, Kotlin, Python, SQLite, Figma, Git, Linux" src="https://skillicons.dev/icons?i=ts,nextjs,react,astro,tailwind,cloudflare,supabase,nodejs,rust,tauri,kotlin,python,sqlite,figma,git,linux&perline=8&theme=light" />
+</picture>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Cloudflare_D1_·_KV_·_R2-161B22?style=flat-square&logo=cloudflareworkers&logoColor=F38020" alt="Cloudflare D1 KV R2" />
+<img src="https://img.shields.io/badge/GSAP-161B22?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
+<img src="https://img.shields.io/badge/Framer_Motion-161B22?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/Theatre.js_3D-161B22?style=flat-square&logo=webgl&logoColor=white" alt="Theatre.js 3D" />
+<img src="https://img.shields.io/badge/Ktor-161B22?style=flat-square&logo=ktor&logoColor=7F52FF" alt="Ktor" />
+<img src="https://img.shields.io/badge/Gemini_AI-161B22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini AI" />
+<img src="https://img.shields.io/badge/Web_Push_VAPID-161B22?style=flat-square&logo=pwa&logoColor=5A0FC8" alt="Web Push VAPID" />
+<img src="https://img.shields.io/badge/FFmpeg-161B22?style=flat-square&logo=ffmpeg&logoColor=007808" alt="FFmpeg" />
+<img src="https://img.shields.io/badge/ResNet--50_·_CNN-161B22?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="ResNet-50 CNN" />
+<img src="https://img.shields.io/badge/Chrome_Extensions-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4" alt="Chrome Extensions" />
+
+</div>
+
+---
+
+### Open Source & Architecture
+
+| Repository | Description | Primary Stack |
 | :--- | :--- | :--- |
-| **[hadirly-showcase](https://github.com/johanpaska/hadirly-showcase)** | Public architecture overview, Mermaid system diagrams, and engineering case study for the Hadirly multi-tenant Cloudflare Edge platform *(no proprietary source code)*. | Architecture, Cloudflare Edge, Docs |
-| **[yunamu-coffee](https://github.com/johanpaska/yunamu-coffee)** | QR table self-ordering web app and real-time Kitchen Display System (KDS) featuring SSE order tracking, Bar/Kitchen station routing, printable QR table tents, and PDF receipts. | Next.js 15, TypeScript, Cloudflare Workers, D1, SSE |
-| **[smart-farm](https://github.com/johanpaska/smart-farm)** | Precision dairy farming telemetry dashboard and IoT node monitoring UI designed around an ESP32 mesh architecture and Bento layout. | HTML, CSS, Tailwind CSS, JavaScript |
-| **[ar-system-pbo](https://github.com/johanpaska/ar-system-pbo)** | Accounts Receivable (AR) REST API implementing layered clean architecture (API/DTO, Domain/Service, Repository, DI) for customer, invoice, and payment allocation lifecycles. | Kotlin, Ktor, REST API |
+| **[hadirly-showcase](https://github.com/johanpaska/hadirly-showcase)** | Architecture overview, Mermaid diagrams & engineering case study for the Hadirly Cloudflare Edge platform *(no proprietary source code)*. | Architecture, Cloudflare Edge |
+| **[yunamu-coffee](https://github.com/johanpaska/yunamu-coffee)** | QR table self-ordering web app and real-time Kitchen Display System (KDS) with SSE tracking, Bar/Kitchen routing, printable QR tents, and PDF receipts. | Next.js 15, Cloudflare Workers, D1, SSE |
+| **[smart-farm](https://github.com/johanpaska/smart-farm)** | Precision dairy farming telemetry dashboard & IoT node monitoring interface designed around an ESP32 mesh architecture and Bento UI. | HTML, CSS, Tailwind CSS, JavaScript |
+| **[ar-system-pbo](https://github.com/johanpaska/ar-system-pbo)** | Accounts Receivable (AR) REST API implementing layered clean architecture (API/DTO, Domain/Service, Repository, DI). | Kotlin, Ktor, REST API |
 
 <details>
 <summary><strong>More systems, internal pipelines &amp; engineering builds</strong></summary>
 
 <br/>
 
-- **3D Interactive Invitation Engine** — Scroll-driven spatial 3D web invitations with fine-art Indonesian cultural heritage scenes, WebP preload pipelines (HTTP/2 103 Early Hints), and Theatre.js/GSAP choreography.
-- **Bukutamu.co** — Dedicated multi-tenant event & digital guestbook deployment engineered on Cloudflare Pages, D1, KV, and R2.
+- **3D Interactive Invitation Engine** — Scroll-driven spatial 3D invitations featuring bespoke Indonesian cultural heritage scenes, HTTP/2 103 Early Hints WebP preload pipelines, and Theatre.js/GSAP motion choreography.
+- **Bukutamu.co** — Dedicated multi-tenant event & digital guestbook deployment built on Cloudflare Pages, D1, KV, and R2.
 - **Automated Media & Carousel Pipeline** — Worker-driven programmatic content rendering and social media workflow system.
-- **Applied Computer Vision & Local Tooling** — ResNet-50 / CNN transfer learning experiments, lightweight Sales CRM, and programmatic SVG generation utilities.
+- **Applied Computer Vision & Local Tooling** — ResNet-50 / CNN transfer learning image classification, lightweight Sales CRM, and programmatic SVG tooling.
 
 </details>
-
----
-
-### Technical Stack
-
-- **Web & Motion:** TypeScript, Next.js (App Router & Edge Runtime), React, Astro, Tailwind CSS, GSAP, Framer Motion, Theatre.js
-- **Cloudflare Edge & Backend:** Cloudflare Workers / Pages, D1 (SQLite), KV, R2, Supabase, Kotlin / Ktor, Python
-- **Desktop & Systems:** Tauri 2, Rust, SQLite (`rusqlite`), Chrome Extensions, PWA / Service Workers, Web Push VAPID
-- **AI & Media Pipelines:** Gemini API, Transfer Learning (ResNet-50 / CNN), FFmpeg, Programmatic Asset Pipelines
-
----
-
-### Focus
-
-- Designing low-latency, cost-efficient multi-tenant architectures on Cloudflare Edge.
-- Building software that stays fast and dependable in real-world operations — live events, F&B kitchens, and local-first desktop workflows.

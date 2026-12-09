@@ -1,0 +1,32 @@
+<svg width="470" height="188" viewBox="0 0 470 188" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hadirly">
+  <defs>
+    <radialGradient id="cglow-hadirly-light" cx="95%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cclip-hadirly-light">
+      <rect x="1" y="1" width="468" height="186" rx="11"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="469" height="187" rx="12" fill="#FFFFFF" stroke="#D8DEE4"/>
+  <g clip-path="url(#cclip-hadirly-light)">
+    <rect x="1" y="1" width="468" height="186" fill="url(#cglow-hadirly-light)"/>
+  </g>
+
+  <!-- Accent dot & status -->
+  <circle cx="29" cy="31" r="3.5" fill="#10B981"/>
+  <text x="40" y="34.5" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.1">LIVE · PRIVATE SOURCE</text>
+  <text x="444" y="38" text-anchor="end" fill="#6B7280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">↗</text>
+
+  <!-- Title & Domain -->
+  <text x="24" y="66" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.4">Hadirly</text>
+  <text x="24" y="84" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">hadirly.id</text>
+
+  <!-- Description (2 lines) -->
+  <text x="24" y="109" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">B2B white-label digital invitation &amp; sub-3s QR</text>
+  <text x="24" y="127" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">guestbook SaaS with 3D cultural heritage scenes.</text>
+
+  <!-- Tech Chips -->
+  <rect x="24" y="144" width="85" height="24" rx="6" fill="#F6F8FA" stroke="#E2E8F0"/><text x="66.5" y="159.5" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Next.js 15</text><rect x="117" y="144" width="118" height="24" rx="6" fill="#F6F8FA" stroke="#E2E8F0"/><text x="176.0" y="159.5" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Cloudflare Edge</text><rect x="243" y="144" width="64" height="24" rx="6" fill="#F6F8FA" stroke="#E2E8F0"/><text x="275.0" y="159.5" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">D1 · R2</text><rect x="315" y="144" width="85" height="24" rx="6" fill="#F6F8FA" stroke="#E2E8F0"/><text x="357.5" y="159.5" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Theatre.js</text>
+</svg>
