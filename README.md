@@ -1,6 +1,6 @@
 ## Johan Paska
 
-Software engineer based in Bandung, Indonesia. I build production web applications, SaaS platforms, and local-first desktop tools — mostly with TypeScript, Next.js, Cloudflare Edge, and Rust.
+Software engineer based in Bandung, Indonesia. I build production web applications, SaaS platforms, AI / Computer Vision systems, and local-first desktop tools — mostly with TypeScript, Next.js, Cloudflare Edge, Python, and Rust.
 
 [hadirly.id](https://hadirly.id) · [creatorku.web.id](https://creatorku.web.id) · [johanpaska@gmail.com](mailto:johanpaska@gmail.com)
 
@@ -25,6 +25,8 @@ Software engineer based in Bandung, Indonesia. I build production web applicatio
 | **[Garis Wedding Planner](https://garisweddingplanner.web.id)** | Commercial wedding planning platform with SEO-first App Router & PWA | Next.js, TypeScript, Tailwind CSS | `Live` · Private |
 | **[INLUX Photobooth](https://inlux.hadirly.id)** | Interactive photobooth showcase, template gallery & booking site | Astro 5, React 19, Tailwind v4, GSAP | `Live` · Private |
 | **Outfitly Studio** | Local-first Windows desktop app (`.exe`/`.msi`) with Chrome Extension bridge for AI content workflows | Tauri 2, Rust, SQLite, Next.js | `Desktop` · Private |
+| **[KopiGrade](https://github.com/johanpaska/kopigrade)** | AI Arabica green coffee bean quality grading web app with multi-bean YOLO11s detection, custom CNN + Grad-CAM XAI & lot batch grading | Python, Flask, YOLO11s, ONNX Runtime, TFLite | `Open Source` |
+| **[Facial Expression AI](https://github.com/johanpaska/facial-expression-ai)** | Real-time 7-class facial emotion recognition using custom PyTorch CNN (FER2013), OpenCV multi-face detection & Streamlit dashboard | Python, PyTorch, OpenCV, Streamlit, SQLite | `Open Source` |
 | **[Yunamu Coffee](https://github.com/johanpaska/yunamu-coffee)** | QR table self-ordering & real-time Kitchen Display System (KDS) with SSE | Next.js 15, Cloudflare Workers, D1, SSE | `Open Source` |
 | **[SmartFarm](https://github.com/johanpaska/smart-farm)** | Precision dairy farming IoT telemetry & AI Copilot dashboard (ESP32 mesh) | HTML, CSS, Tailwind CSS, JavaScript | `Open Source` |
 | **[AR System](https://github.com/johanpaska/ar-system-pbo)** | Accounts Receivable REST API with layered clean architecture | Kotlin, Ktor, REST API | `Open Source` |
@@ -49,4 +51,4 @@ Software engineer based in Bandung, Indonesia. I build production web applicatio
 | **Edge & Backend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Csupabase%2Cnodejs%2Ckotlin%2Cktor%2Cpython%2Csqlite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Csupabase%2Cnodejs%2Ckotlin%2Cktor%2Cpython%2Csqlite&theme=light" /><img alt="Cloudflare, Workers, Supabase, Node.js, Kotlin, Ktor, Python, SQLite" src="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Csupabase%2Cnodejs%2Ckotlin%2Cktor%2Cpython%2Csqlite&theme=light" height="36" /></picture> |
 | **Desktop, AI & Tools** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ctauri%2Cpytorch%2Cgit%2Cgithubactions%2Clinux%2Cpostman&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Ctauri%2Cpytorch%2Cgit%2Cgithubactions%2Clinux%2Cpostman&theme=light" /><img alt="Rust, Tauri, PyTorch, Git, GitHub Actions, Linux, Postman" src="https://skillicons.dev/icons?i=rust%2Ctauri%2Cpytorch%2Cgit%2Cgithubactions%2Clinux%2Cpostman&theme=light" height="36" /></picture> |
 
-<sub>Also working with: Cloudflare D1 / KV / R2 · OpenNext · GSAP · Framer Motion · Theatre.js · Gemini API · Web Push VAPID · FFmpeg · Chrome Extensions</sub>
+<sub>Also working with: Cloudflare D1 / KV / R2 · OpenNext · YOLO11 · ONNX Runtime · TensorFlow Lite · OpenCV · Flask · Streamlit · GSAP · Framer Motion · Theatre.js · Gemini API · Web Push VAPID · FFmpeg · Chrome Extensions</sub>
